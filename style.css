@@ -1,0 +1,150 @@
+/* General Body & Background Styling */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-image: url('https://images.pexels.com/photos/1722183/pexels-photo-1722183.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem 1rem;
+    box-sizing: border-box;
+}
+
+/* Form Container */
+.form-container {
+    background-color: #ffffff;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Form Header */
+.form-header h1 {
+    margin: 0 0 0.5rem 0;
+    font-size: 2rem;
+    color: #333;
+}
+
+.form-header p {
+    margin: 0 0 2rem 0;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+/* Form Rows for side-by-side fields */
+.form-row {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap; /* Allows fields to stack on smaller screens */
+}
+
+/* General Form Group Styling */
+.form-group {
+    flex: 1; /* Makes fields in a row share space equally */
+    min-width: 200px; /* Prevents fields from getting too small */
+    margin-bottom: 1.25rem;
+    position: relative; /* For error message positioning */
+}
+
+/* Labels */
+.form-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+/* Input Fields */
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="url"],
+.form-group input[type="password"] {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #f59e0b; /* Orange color on focus */
+}
+
+/* Terms and Conditions Checkbox */
+.form-group.terms {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    flex-wrap: nowrap;
+}
+
+.form-group.terms input[type="checkbox"] {
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+.form-group.terms label {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 0;
+}
+
+.form-group.terms a {
+    color: #f59e0b;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.form-group.terms a:hover {
+    text-decoration: underline;
+}
+
+
+/* Submit Button */
+button[type="submit"] {
+    width: 100%;
+    padding: 0.9rem;
+    background-color: #f59e0b; /* Orange */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #d97706; /* Darker Orange */
+}
+
+/* Error Styling */
+.form-group.error input {
+    border-color: #e53e3e; /* Red */
+}
+
+.form-group .error-message {
+    color: #e53e3e;
+    font-size: 0.8rem;
+    display: block;
+    margin-top: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}
